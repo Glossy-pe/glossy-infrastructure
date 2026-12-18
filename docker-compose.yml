@@ -42,7 +42,7 @@ services:
       - .env
 
     environment:
-      GLOSSY_OAUTH_JWKS_URI: ${GLOSSY_OAUTH_JWKS_URI:-http://oauth2-service:9000/oauth2/jwks}
+      GLOSSY_OAUTH_JWKS_URI: http://oauth2-service:9000/oauth2/jwks
 
     depends_on:
       - db
